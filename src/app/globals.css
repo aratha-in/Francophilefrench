@@ -639,25 +639,59 @@ body {
   align-items: center;
   justify-content: center;
   transition: all 0.3s ease;
-  animation: whatsappPulse 2s infinite;
+  animation: whatsappPulse 2.4s infinite, whatsappJiggle 3.2s ease-in-out infinite;
+  transform-origin: center;
 }
 
 .whatsapp-float:hover {
   background-color: #128c7e;
-  transform: scale(1.1) rotate(5deg);
+  transform: scale(1.12) rotate(5deg);
   box-shadow: 0 8px 20px rgba(37, 211, 102, 0.5);
   animation: none;
 }
 
 @keyframes whatsappPulse {
   0% {
-    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55);
   }
   70% {
-    box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
   }
   100% {
     box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+@keyframes whatsappJiggle {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  10% {
+    transform: translateY(-6px) rotate(-10deg) scale(1.05);
+  }
+  18% {
+    transform: translateY(-4px) rotate(10deg) scale(1.06);
+  }
+  26% {
+    transform: translateY(-6px) rotate(-8deg) scale(1.04);
+  }
+  34% {
+    transform: translateY(-2px) rotate(6deg) scale(1.02);
+  }
+  42% {
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+  65% {
+    transform: translateY(-7px) rotate(0deg);
+  }
+  80% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float {
+    animation: none;
   }
 }
 
