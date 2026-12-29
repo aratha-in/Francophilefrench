@@ -105,8 +105,18 @@ export const Footer: React.FC = () => {
               </Link>
             </li>
             <li>
+              <Link href="/certificates" className="footer-link">
+                Certificates
+              </Link>
+            </li>
+            <li>
               <Link href="/contact" className="footer-link">
                 Contact Us
+              </Link>
+            </li>
+            <li>
+              <Link href="/admin/assessments" className="footer-link">
+                Assessment Admin
               </Link>
             </li>
           </ul>
@@ -118,7 +128,7 @@ export const Footer: React.FC = () => {
             Contact Info
           </h4>
           <p className="footer-text" style={{ marginBottom: "8px" }}>
-            📍 Mailing Address: 29, 401, Hira Mansion, 5-9, opp. to Paigah Plaza, Hill Fort, Adarsh Nagar, Hyderabad, Telangana 500004
+            📍 Mailing Address: G.S Towers, 403, Himayat Nagar Rd, AP State Housing Board, Himayatnagar, Hyderabad, Telangana 500029
           </p>
           <p className="footer-text" style={{ marginBottom: "8px" }}>
             📞 Admissions & Helpdesk: +91 9000-266-171

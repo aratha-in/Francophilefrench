@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import AssessmentRegistrationCard from "@/components/AssessmentRegistrationCard";
 
 export const metadata: Metadata = {
   title: "Learn French in Hyderabad | DELF A1-C2 Prep | Institute of French Studies",
@@ -37,10 +38,10 @@ export default function Home() {
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "29, 401, Hira Mansion, 5-9, opp. to Paigah Plaza, Hill Fort, Adarsh Nagar",
+          "streetAddress": "G.S Towers, 403, Himayat Nagar Rd, AP State Housing Board, Himayatnagar",
           "addressLocality": "Hyderabad",
           "addressRegion": "Telangana",
-          "postalCode": "500004",
+          "postalCode": "500029",
           "addressCountry": "IN"
         },
         "description": "Hyderabad's premier French language institute providing certified DELF, DALF, and TEF/TCF preparation courses aligned with the Common European Framework of Reference for Languages (CEFR)."
@@ -69,7 +70,7 @@ export default function Home() {
       <section className="hero">
         <div className="container grid-responsive-2" style={{ alignItems: "center" }}>
           <div className="hero-content animate-fade-in">
-            <span className="badge badge-primary" style={{ marginBottom: "16px" }}>Bienvenue chez Francophile French</span>
+            <span className="badge badge-primary" style={{ marginBottom: "16px" }}>Welcome to Francophile French</span>
             <h1 style={{ marginBottom: "20px" }}>
               Master the Language of <span className="text-gradient">Diplomacy & Culture</span>
             </h1>
@@ -86,58 +87,10 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Visual Showcase (Glassmorphic Accent Container) */}
+          {/* TCF/TEF Saturday Assessment Registration Card */}
           <div className="animate-fade-in delay-1" style={{ display: "flex", justifyContent: "center" }}>
-            <div className="glass-card" style={{
-              width: "100%",
-              maxWidth: "450px",
-              padding: "40px",
-              position: "relative",
-              overflow: "hidden",
-              border: "1px solid var(--card-border)",
-              boxShadow: "var(--shadow-lg)"
-            }}>
-              {/* French Flag Ribbon Accent */}
-              <div style={{
-                position: "absolute",
-                top: 0,
-                left: 0,
-                width: "100%",
-                height: "6px",
-                display: "flex"
-              }}>
-                <div style={{ flex: 1, backgroundColor: "#002395" }}></div>
-                <div style={{ flex: 1, backgroundColor: "#FFFFFF" }}></div>
-                <div style={{ flex: 1, backgroundColor: "#ED2939" }}></div>
-              </div>
-
-              <h3 style={{ fontSize: "1.8rem", marginBottom: "16px", fontFamily: "var(--font-serif)" }}>
-                Start Your Journey
-              </h3>
-              <p style={{ fontSize: "0.95rem", opacity: 0.8, marginBottom: "24px" }}>
-                Sign up for an evaluation test to discover your DELF level, or request a brochure of our academic schedules.
-              </p>
-              
-              <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px", borderRadius: "8px", background: "rgba(11,37,91,0.04)" }}>
-                  <span style={{ fontSize: "1.5rem" }}>💬</span>
-                  <div>
-                    <h5 style={{ fontWeight: "600", fontSize: "0.9rem" }}>Free Placement Test</h5>
-                    <p style={{ fontSize: "0.8rem", opacity: 0.7 }}>15-minute quick assessment</p>
-                  </div>
-                </div>
-                <div style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px", borderRadius: "8px", background: "rgba(11,37,91,0.04)" }}>
-                  <span style={{ fontSize: "1.5rem" }}>🎓</span>
-                  <div>
-                    <h5 style={{ fontWeight: "600", fontSize: "0.9rem" }}>Official Certifications</h5>
-                    <p style={{ fontSize: "0.8rem", opacity: 0.7 }}>DELF, DALF & TEF training</p>
-                  </div>
-                </div>
-              </div>
-
-              <Link href="/free-test" className="btn btn-secondary" style={{ width: "100%", marginTop: "24px", textAlign: "center" }}>
-                Take Free Test
-              </Link>
+            <div style={{ width: "100%", maxWidth: "480px" }}>
+              <AssessmentRegistrationCard compact />
             </div>
           </div>
         </div>
@@ -244,9 +197,9 @@ export default function Home() {
       {/* CTA Section */}
       <section className="section" style={{ position: "relative", overflow: "hidden", borderTop: "1px solid var(--card-border)" }}>
         <div className="container" style={{ textAlign: "center", maxWidth: "800px" }}>
-          <h2 style={{ fontSize: "2.8rem", marginBottom: "20px" }}>Prêt à parler français?</h2>
+          <h2 style={{ fontSize: "2.8rem", marginBottom: "20px" }}>Ready to Speak French?</h2>
           <p className="subtitle" style={{ margin: "0 auto 32px auto" }}>
-            Join our community of francophones today. Enroll in one of our summer terms or take a free placement test to find the right level for you.
+            Join our community of francophones today. Enroll in one of our upcoming terms or register for our Saturday TCF/TEF practice assessment.
           </p>
           <div style={{ display: "flex", gap: "16px", justifyContent: "center" }}>
             <Link href="/courses" className="btn btn-primary">

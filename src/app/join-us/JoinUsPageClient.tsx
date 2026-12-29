@@ -78,7 +78,7 @@ export default function JoinUsPageClient() {
         {/* Page Header */}
         <div style={{ textAlign: "center", marginBottom: "60px" }}>
           <span className="badge badge-gold" style={{ marginBottom: "16px" }}>Careers at IFS</span>
-          <h1 style={{ fontSize: "3rem", marginBottom: "20px" }}>Rejoignez Notre Équipe</h1>
+          <h1 style={{ fontSize: "3rem", marginBottom: "20px" }}>Join Our Team</h1>
           <p className="subtitle" style={{ margin: "0 auto", maxWidth: "700px" }}>
             Join a passionate community of educators and cultural ambassadors. Help us shape the future of French language learning.
           </p>
@@ -150,7 +150,7 @@ export default function JoinUsPageClient() {
                 borderRadius: "12px"
               }} className="animate-fade-in">
                 <span style={{ fontSize: "3rem" }}>🎉</span>
-                <h3 style={{ color: "var(--success)", fontSize: "1.4rem", margin: "16px 0 8px 0" }}>Candidature Envoyée!</h3>
+                <h3 style={{ color: "var(--success)", fontSize: "1.4rem", margin: "16px 0 8px 0" }}>Application Submitted!</h3>
                 <p style={{ fontSize: "0.9rem", opacity: 0.9, marginBottom: "24px" }}>
                   Thank you for applying to the Institute. Our academic recruitment board will review your profile and respond within 5 business days.
                 </p>

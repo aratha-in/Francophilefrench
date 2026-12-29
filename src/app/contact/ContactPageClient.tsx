@@ -55,7 +55,7 @@ export default function ContactPageClient() {
 
       setStatus({
         type: "success",
-        text: "Merci! Your inquiry has been submitted. Our admissions team will email you shortly."
+        text: "Thank you! Your inquiry has been submitted. Our admissions team will email you shortly."
       });
       setName("");
       setEmail("");
@@ -76,7 +76,7 @@ export default function ContactPageClient() {
       {/* Header */}
       <section className="page-header">
         <div className="container">
-          <span className="badge badge-primary" style={{ marginBottom: "12px" }}>Contactez-nous</span>
+          <span className="badge badge-primary" style={{ marginBottom: "12px" }}>Contact Us</span>
           <h1 className="page-title">Connect With Us</h1>
           <p className="subtitle" style={{ margin: "0 auto" }}>
             Have questions about levels, registration, or certifications? Send us a message.
@@ -102,7 +102,7 @@ export default function ContactPageClient() {
                 <span style={{ fontSize: "1.8rem" }}>📍</span>
                 <div>
                   <h4 style={{ fontSize: "1.1rem", fontWeight: "600", marginBottom: "4px" }}>Mailing Address</h4>
-                  <p style={{ fontSize: "0.9rem", opacity: 0.7 }}>29, 401, Hira Mansion, 5-9, opp. to Paigah Plaza, Hill Fort, Adarsh Nagar, Hyderabad, Telangana 500004</p>
+                  <p style={{ fontSize: "0.9rem", opacity: 0.7 }}>G.S Towers, 403, Himayat Nagar Rd, AP State Housing Board, Himayatnagar, Hyderabad, Telangana 500029</p>
                 </div>
               </div>
 

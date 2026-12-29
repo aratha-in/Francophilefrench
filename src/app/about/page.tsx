@@ -52,7 +52,7 @@ export default function AboutPage() {
             "name": "Where is the Institute of French Studies located, and how can I contact admissions?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our campus is located at 29, 401, Hira Mansion, 5-9, Hill Fort, Adarsh Nagar, Hyderabad, Telangana 500004, India. You can contact our admissions desk via phone or WhatsApp at +91-9000-266-171, or via email at info@francophilefrench.com."
+              "text": "Our campus is located at G.S Towers, 403, Himayat Nagar Rd, AP State Housing Board, Himayatnagar, Hyderabad, Telangana 500029, India. You can contact our admissions desk via phone or WhatsApp at +91-9000-266-171, or via email at info@francophilefrench.com."
             }
           },
           {
@@ -87,7 +87,7 @@ export default function AboutPage() {
       <section className="page-header">
         <div className="container">
           <span className="badge badge-primary" style={{ marginBottom: "12px" }}>Alliance et Excellence</span>
-          <h1 className="page-title">À Propos de L&apos;Institut</h1>
+          <h1 className="page-title">About the Institute</h1>
           <p className="subtitle" style={{ margin: "0 auto" }}>
             Learn about our heritage, teaching philosophy, and commitment to academic excellence.
           </p>
@@ -184,7 +184,7 @@ export default function AboutPage() {
             </ul>
             <a
               href={`https://wa.me/919000266171?text=${encodeURIComponent(
-                `Bonjour! I want to inquire about the TEF/TCF program (A0 to B2). Please share details regarding schedules, fees, and next batches.`
+                `Hello! I want to inquire about the TEF/TCF program (A0 to B2). Please share details regarding schedules, fees, and next batches.`
               )}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -228,7 +228,7 @@ export default function AboutPage() {
       <section className="section" style={{ backgroundColor: "rgba(11,37,91,0.02)", borderTop: "1px solid var(--card-border)" }}>
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: "60px" }}>
-            <span className="badge badge-primary" style={{ marginBottom: "12px" }}>Questions Fréquentes</span>
+            <span className="badge badge-primary" style={{ marginBottom: "12px" }}>Frequently Asked Questions</span>
             <h2 style={{ fontSize: "2.5rem" }}>Frequently Asked Questions</h2>
             <p className="subtitle" style={{ margin: "0 auto" }}>
               Direct answers to common questions about French language courses at our Hyderabad center.
@@ -259,7 +259,7 @@ export default function AboutPage() {
                 Where is the Institute of French Studies located, and how can I contact admissions?
               </h3>
               <p style={{ fontSize: "0.95rem", opacity: 0.85, lineHeight: "1.6" }}>
-                Our campus is located at <strong>29, 401, Hira Mansion, 5-9, Hill Fort, Adarsh Nagar, Hyderabad, Telangana 500004, India</strong>. You can contact our admissions desk via phone or WhatsApp at <strong>+91-9000-266-171</strong>, or via email at <strong>info@francophilefrench.com</strong>.
+                Our campus is located at <strong>G.S Towers, 403, Himayat Nagar Rd, AP State Housing Board, Himayatnagar, Hyderabad, Telangana 500029, India</strong>. You can contact our admissions desk via phone or WhatsApp at <strong>+91-9000-266-171</strong>, or via email at <strong>info@francophilefrench.com</strong>.
               </p>
             </div>
 

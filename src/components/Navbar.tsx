@@ -31,6 +31,7 @@ export const Navbar: React.FC = () => {
   // Base links available to everyone
   const links = [
     { name: "Home", path: "/" },
+    { name: "Certificates", path: "/certificates" },
     { name: "Courses", path: "/courses" },
     { name: "About Us", path: "/about" },
     { name: "Contact Us", path: "/contact" },

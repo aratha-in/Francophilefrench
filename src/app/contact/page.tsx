@@ -4,7 +4,7 @@ import ContactPageClient from "./ContactPageClient";
 
 export const metadata: Metadata = {
   title: "Contact Admissions & Admissions Office | Institute of French Studies",
-  description: "Get in touch with the Institute of French Studies in Hyderabad. Connect with our admissions desk via phone at +91 9000-266-171, email, or visit our Adarsh Nagar campus.",
+  description: "Get in touch with the Institute of French Studies in Hyderabad. Connect with our admissions desk via phone at +91 9000-266-171, email, or visit our Himayatnagar campus.",
   alternates: {
     canonical: "https://www.francophilefrench.com/contact",
   },
@@ -31,10 +31,10 @@ export default function ContactPage() {
       "email": "info@francophilefrench.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "29, 401, Hira Mansion, 5-9, opp. to Paigah Plaza, Hill Fort, Adarsh Nagar",
+        "streetAddress": "G.S Towers, 403, Himayat Nagar Rd, AP State Housing Board, Himayatnagar",
         "addressLocality": "Hyderabad",
         "addressRegion": "Telangana",
-        "postalCode": "500004",
+        "postalCode": "500029",
         "addressCountry": "IN"
       },
       "geo": {

@@ -75,8 +75,8 @@ export default function CoursesPageClient() {
       {/* Header */}
       <section className="page-header">
         <div className="container">
-          <span className="badge badge-primary" style={{ marginBottom: "12px" }}>Programmes d&apos;études</span>
-          <h1 className="page-title">Nos Cours de Français</h1>
+          <span className="badge badge-primary" style={{ marginBottom: "12px" }}>Study Programs</span>
+          <h1 className="page-title">Our French Courses</h1>
           <p className="subtitle" style={{ margin: "0 auto" }}>
             Explore our curriculum. Choose the right course level to accelerate your language proficiency.
           </p>
@@ -195,12 +195,12 @@ export default function CoursesPageClient() {
 
                     <a
                       href={`https://wa.me/919000266171?text=${encodeURIComponent(
-                        `Bonjour! I am interested in knowing more about the following course:\n\n` +
+                        `Hello! I am interested in knowing more about the following course:\n\n` +
                         `📚 *Course:* ${course.title}\n` +
                         `🎓 *Level:* DELF ${course.level}\n` +
                         `📅 *Schedule:* ${course.schedule}\n` +
                         `⏱️ *Duration:* ${course.duration}\n\n` +
-                        `Please provide more details on how to register. Merci!`
+                        `Please provide more details on how to register. Thank you!`
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
